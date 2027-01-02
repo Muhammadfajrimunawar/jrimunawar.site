@@ -3,4 +3,4 @@ Allow: /
 Disallow: /*.png$
 Disallow: /*.jpg$
 
-Sitemap: https://www.jrimunawargroup.id/sitemap.xml
+Sitemap: https://jrimunawar.site/sitemap.xml
