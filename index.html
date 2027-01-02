@@ -3,9 +3,53 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <!-- Mencegah gambar diindeks / muncul di Google Gambar -->
-  <meta name="robots" content="noimageindex" />
-  <title>Jri Munawar </title>
+
+  <!-- ==========================================
+       SEO MULTI-SEARCH ENGINE (Google, Bing, Yahoo, Yandex, Baidu)
+       Tetap mencegah gambar diindeks (noimageindex)
+  ========================================== -->
+  <meta name="robots" content="index, follow, noimageindex, max-snippet:-1, max-video-preview:-1" />
+  <meta name="googlebot" content="index, follow, noimageindex" />
+  <meta name="bingbot" content="index, follow, noimageindex" />
+  <meta name="yandex" content="index, follow, noimageindex" />
+  <meta name="Baiduspider" content="index, follow, noimageindex" />
+
+  <title>Jri Munawar | Personal Landing Page</title>
+  <meta name="description" content="Personal Landing Page resmi Jri Munawar (Muhammad Fajri Munawar). Tautan resmi ke Jri Munawar Group, Infotrink, YouTube, TikTok, Instagram, X, Threads, Discord, Facebook, WhatsApp, WeChat, dan Email." />
+  <meta name="keywords" content="Jri Munawar, Muhammad Fajri Munawar, Jri Munawar Group, Infotrink, Personal Landing Page, Jakarta" />
+  <meta name="author" content="Jri Munawar" />
+  <meta name="format-detection" content="telephone=no" />
+  <meta http-equiv="content-language" content="id, en" />
+
+  <!-- Canonical URL (Ganti dengan domain asli halaman ini jika berbeda) -->
+  <link rel="canonical" href="https://www.jrimunawargroup.id/" />
+
+  <!-- Open Graph (Untuk pratinjau di Facebook, WhatsApp, Yahoo, Bing, Yandex, Baidu) -->
+  <meta property="og:type" content="profile" />
+  <meta property="og:site_name" content="Jri Munawar" />
+  <meta property="og:title" content="Jri Munawar | Personal Landing Page" />
+  <meta property="og:description" content="Personal Landing Page resmi Jri Munawar. Akses seluruh tautan resmi media sosial, kontak, Jri Munawar Group, dan Infotrink." />
+  <meta property="og:url" content="https://www.jrimunawargroup.id/" />
+  <meta property="og:locale" content="id_ID" />
+
+  <!-- Twitter / X Card -->
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Jri Munawar | Personal Landing Page" />
+  <meta name="twitter:description" content="Personal Landing Page resmi Jri Munawar. Akses seluruh tautan resmi media sosial dan kontak." />
+  <meta name="twitter:creator" content="@Jri_munawar" />
+
+  <!-- Verifikasi Webmaster (Opsional: isi content jika mendaftarkan ke masing-masing webmaster) -->
+  <!-- <meta name="msvalidate.01" content="KODE_BING_YAHOO" /> -->
+  <!-- <meta name="yandex-verification" content="KODE_YANDEX" /> -->
+  <!-- <meta name="baidu-site-verification" content="KODE_BAIDU" /> -->
+
+  <!-- ==========================================
+       KEAMANAN BROWSER / CLIENT-SIDE HEADERS
+  ========================================== -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests;" />
+  <meta http-equiv="X-Content-Type-Options" content="nosniff" />
+  <meta http-equiv="X-XSS-Protection" content="1; mode=block" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
 
   <!-- Favicon & App Icons -->
   <link rel="icon" type="image/png" sizes="32x32" href="2206.png" />
@@ -17,6 +61,28 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+
+  <!-- Data Terstruktur (Schema.org JSON-LD) untuk semua Mesin Pencari -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Jri Munawar",
+    "alternateName": "Muhammad Fajri Munawar",
+    "url": "https://www.jrimunawargroup.id/",
+    "email": "mailto:muhfajrimunawar@gmail.com",
+    "sameAs": [
+      "https://youtube.com/@jrimunawar.028",
+      "https://www.jrimunawargroup.id",
+      "https://www.infotrink.id",
+      "https://www.tiktok.com/@jrimunawar028",
+      "https://www.facebook.com/share/1KnATy7bmo/",
+      "https://discord.gg/d59ZJfNJ",
+      "https://www.threads.com/@jri_munawar",
+      "https://x.com/Jri_munawar"
+    ]
+  }
+  </script>
 
   <style>
     :root {
@@ -1022,6 +1088,17 @@
   </main>
 
   <script>
+    'use strict';
+
+    // Mencegah halaman dibuka di dalam iframe situs lain (anti-clickjacking)
+    if (window.top !== window.self) {
+      try {
+        window.top.location = window.self.location;
+      } catch (e) {
+        document.body.innerHTML = '';
+      }
+    }
+
     let splashDismissed = false;
     let hideTimeoutId = null;
     let typingIntervalId = null;
