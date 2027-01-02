@@ -1,0 +1,12 @@
+# Konfigurasi keamanan dasar untuk Apache.
+# Jika server bukan Apache, jangan unggah file ini; gunakan konfigurasi setara dari penyedia hosting.
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+  Header always set Strict-Transport-Security "max-age=31536000"
+</IfModule>
+
+# Jangan aktifkan Content-Security-Policy secara membabi buta:
+# situs memakai Google Fonts dan skrip/style yang perlu diuji sebelum CSP diterapkan.

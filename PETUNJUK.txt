@@ -1,0 +1,38 @@
+PAKET SEO — JRIMUNAWAR.SITE
+
+ISI PAKET
+- index.html : halaman utama dengan metadata SEO dan data terstruktur.
+- robots.txt : mengizinkan crawler mengakses situs dan menunjukkan lokasi sitemap.
+- sitemap.xml : peta URL utama situs.
+- .htaccess : header keamanan dasar khusus Apache (opsional).
+
+PENTING
+1. Cadangkan file situs lama sebelum mengganti apa pun.
+2. Unggah index.html ke folder root situs (biasanya public_html) dan pastikan file aset lama
+   seperti 2206.png, background.png, foto, dan file pendukung lainnya tetap berada di lokasi
+   yang sama. Paket ini tidak mengubah isi folder aset.
+3. Unggah robots.txt dan sitemap.xml ke folder root sehingga dapat dibuka di:
+   https://jrimunawar.site/robots.txt
+   https://jrimunawar.site/sitemap.xml
+4. Unggah .htaccess HANYA jika hosting memakai Apache dan sudah ada cadangan .htaccess lama.
+   Jangan menimpa aturan .htaccess lama tanpa memeriksanya. Jika memakai Nginx atau platform
+   hosting lain, aturan header harus dipasang melalui konfigurasi platform tersebut.
+5. Setelah file diunggah, uji halaman utama, gambar, tautan, robots.txt, dan sitemap.xml.
+6. Daftarkan dan verifikasi domain di Google Search Console, Bing Webmaster Tools, dan
+   Yandex Webmaster. Kirim sitemap.xml dari masing-masing dashboard.
+7. Yahoo Search menggunakan hasil pencarian yang banyak bergantung pada ekosistem Bing;
+   verifikasi dan pengiriman sitemap di Bing adalah langkah penting untuk Yahoo.
+8. Untuk Baidu, verifikasi domain dan pengiriman URL/sitemap dilakukan melalui Baidu Search
+   Resource Platform jika layanan tersebut tersedia untuk akun dan wilayah Anda.
+
+CATATAN INDEKS
+Pengiriman sitemap dan permintaan pengindeksan bukan jaminan halaman langsung tampil.
+Mesin pencari menentukan sendiri apakah dan kapan halaman dimasukkan ke indeks serta
+bagaimana peringkatnya. Nama yang sangat spesifik seperti "Jri Munawar" akan lebih mudah
+dicocokkan setelah situs dan profil terkait dikenali konsisten oleh mesin pencari.
+
+KEAMANAN
+Header pada .htaccess hanya perlindungan dasar di lapisan browser. Keamanan server tetap
+bergantung pada hosting: pembaruan sistem, pembatasan akses panel, autentikasi dua faktor,
+backup, proteksi DDoS/WAF, izin file, dan perlindungan database/akun. Jangan menaruh
+password, token API, atau kunci rahasia di HTML publik.
