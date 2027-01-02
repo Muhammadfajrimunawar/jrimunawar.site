@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /*.png$
+Disallow: /*.jpg$
 
-Sitemap: https://jrimunawar.site/sitemap.xml
+Sitemap: https://www.jrimunawargroup.id/sitemap.xml
